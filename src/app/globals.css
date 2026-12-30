@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+:root {
+  --navbar-height: 82px;
+  --bg-black: #07080B;
+  --surface-dark: #111318;
+  --gold-500: #D4AD6A;
+  --gold-400: #E2C285;
+  --warm-white: #F7F4EE;
+  --surface-white: #FFFFFF;
+  --surface-light: #F6F8FB;
+  --text-primary: #202938;
+  --text-muted: #687386;
+}
+
+@theme inline {
+  --color-bg-black: var(--bg-black);
+  --color-surface-dark: var(--surface-dark);
+  --color-gold-500: var(--gold-500);
+  --color-gold-400: var(--gold-400);
+  --color-warm-white: var(--warm-white);
+  --color-surface-white: var(--surface-white);
+  --color-surface-light: var(--surface-light);
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color: var(--warm-white);
+  background-color: var(--bg-black);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+section[id] {
+  scroll-margin-top: var(--navbar-height);
+}
+
+#home {
+  scroll-margin-top: 0px;
+}
+
+@media (max-width: 1023px) and (pointer: coarse) {
+  html[data-block-mobile="true"],
+  html[data-block-mobile="true"] body {
+    overflow: hidden !important;
+    height: 100svh !important;
+  }
+  html[data-block-mobile="true"] .desktop-only-page-shell {
+    display: none !important;
+  }
+  html[data-block-mobile="true"] .mobile-block-overlay {
+    display: flex !important;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--warm-white);
+  background-color: var(--bg-black);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+@keyframes orbitSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes waveHighlight {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: translateX(-8%);
+  }
+  50% {
+    opacity: 0.65;
+    transform: translateX(8%);
+  }
+}
+
+@keyframes cardProgressFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.orbit-spin-slow {
+  animation: orbitSpinSlow 48s linear infinite;
+}
+
+.wave-highlight-move {
+  animation: waveHighlight 10s ease-in-out infinite;
+}
+
+.scene-paused .orbit-spin-slow,
+.scene-paused .wave-highlight-move {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .orbit-spin-slow,
+  .wave-highlight-move {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

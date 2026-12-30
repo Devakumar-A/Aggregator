@@ -12,6 +12,6 @@ export default function robots(): MetadataRoute.Robots {
         "/apple-touch-icon.png",
       ],
     },
-    sitemap: "https://aggregator.starlighthotels.in/sitemap.xml",
+    sitemap: "https://partners.starlighthotels.in/sitemap.xml",
   };
 }

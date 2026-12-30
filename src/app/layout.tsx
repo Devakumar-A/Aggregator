@@ -18,7 +18,7 @@ const manrope = Manrope({
   display: "swap",
 });
 
-const SITE_URL = "https://aggregator.starlighthotels.in";
+const SITE_URL = "https://partners.starlighthotels.in";
 
 const SEO_TITLE = "List Your Hotel Online in India | Starlight Hotels";
 const SEO_DESCRIPTION =

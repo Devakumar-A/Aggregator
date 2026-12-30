@@ -75,7 +75,7 @@ export function MobileBlockOverlay() {
     const url =
       typeof window !== "undefined"
         ? window.location.href
-        : "https://aggregator.starlighthotels.in";
+        : "https://partners.starlighthotels.in";
     try {
       await navigator.clipboard.writeText(url);
       setCopied(true);

@@ -19,7 +19,7 @@ const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   name: "Starlight Hotels",
-  url: "https://aggregator.starlighthotels.in/",
+  url: "https://partners.starlighthotels.in/",
 };
 
 export default function Home() {

@@ -15,9 +15,22 @@ import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Footer } from "@/components/layout/Footer";
 import { SECTION_IDS } from "@/lib/constants";
 
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Starlight Hotels",
+  url: "https://aggregator.starlighthotels.in/",
+};
+
 export default function Home() {
   return (
     <div id={SECTION_IDS.home} className="min-h-screen flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(websiteSchema),
+        }}
+      />
       <Navbar />
 
       <main className="flex-1">

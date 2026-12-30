@@ -26,6 +26,7 @@ const SEO_DESCRIPTION =
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  applicationName: "Starlight Hotels",
   title: SEO_TITLE,
   description: SEO_DESCRIPTION,
   alternates: {
@@ -33,12 +34,13 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/starlight-favicon-90.webp", type: "image/webp", sizes: "90x90" },
-      { url: "/starlight-favicon.png", type: "image/png", sizes: "512x512" },
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48", type: "image/x-icon" },
+      { url: "/icon-96.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
     ],
-    shortcut: ["/starlight-favicon-90.webp"],
+    shortcut: [{ url: "/favicon.ico", type: "image/x-icon" }],
     apple: [
-      { url: "/starlight-favicon.png", sizes: "512x512", type: "image/png" },
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
   openGraph: {
